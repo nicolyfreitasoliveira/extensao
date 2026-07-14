@@ -1,0 +1,360 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  background: #FAF7F2;
+}
+
+.page {
+  width: 380px;
+  min-height: 270px;
+  margin: 0;
+  padding: 22px 12px;
+  box-shadow: 0 10px 28px #6B4F3A33;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+  font-weight: normal;
+}
+
+h1 {
+  margin-bottom: 25px;
+  text-align: center;
+  font-size: 14px;
+}
+
+h2 {
+  margin: 8px 0 12px;
+  text-align: center;
+  font-size: 12px;
+}
+
+label {
+  display: block;
+  margin: 0 0 3px;
+  font-size: 7px;
+}
+
+input {
+  width: 100%;
+  height: 25px;
+  margin-bottom: 10px;
+  border: 1px solid #E6C98F;
+}
+
+button {
+  height: 19px;
+  border: 0;
+  font-size: 7px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #A85F25;
+  color: #FFFFFF;
+}
+
+nav {
+  margin-bottom: 34px;
+  text-align: center;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #A85F25;
+}
+
+/* Login: padrão compartilhado baseado no cadastro. */
+.login-screen {
+  color: #6B4F3A;
+  background: #FAF7F2;
+}
+
+.login-page {
+  padding: 56px 100px 39px;
+  background: #FFF4D6;
+  border-left: 6px solid #8A633F;
+}
+
+.login-page input {
+  background: #FFFFFF;
+  border-color: #E6C98F;
+}
+
+.login-page button {
+  display: block;
+  width: 78px;
+  margin: 18px auto 0;
+  color: #FFFFFF;
+  background: #D9822B;
+}
+
+.login-page button:hover {
+  background: #A85F25;
+}
+
+.login-screen nav a:hover {
+  color: #A85F25;
+}
+
+/* Dashboard: padrão compartilhado baseado no cadastro. */
+.dashboard-screen {
+  color: #6B4F3A;
+  background: #FAF7F2;
+}
+
+.dashboard-page {
+  background: #FFF4D6;
+  border-left: 6px solid #8A633F;
+}
+
+.dashboard-page nav a {
+  color: #8A633F;
+}
+
+.dashboard-page nav a:hover {
+  color: #A85F25;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 13px;
+}
+
+.card {
+  width: 143px;
+}
+
+.card p {
+  margin-bottom: 2px;
+  font-size: 10px;
+}
+
+.card-box {
+  height: 164px;
+  background: #FFFFFF;
+  border-top: 5px solid #E6C98F;
+}
+
+/* Cadastro: amarelo claro e detalhes em marrom. */
+.cadastro-screen {
+  color: #6B4F3A;
+  background: #FAF7F2;
+}
+
+.form-page {
+  min-height: 270px;
+  background: #FFF4D6;
+  border-left: 6px solid #8A633F;
+}
+
+.form-page nav {
+  margin-bottom: 29px;
+}
+
+.form-page nav a {
+  color: #8A633F;
+}
+
+.form-page nav a:hover {
+  color: #A85F25;
+}
+
+.form-page h2 {
+  margin-bottom: 10px;
+}
+
+.form-page form {
+  max-width: 278px;
+}
+
+.form-page input {
+  background: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+.row {
+  display: flex;
+  gap: 19px;
+}
+
+.field-address {
+  width: 180px;
+}
+
+.field-cpf {
+  width: 180px;
+}
+
+.field-number {
+  width: 56px;
+}
+
+.field-dependents {
+  width: 106px;
+}
+
+.save-button {
+  display: block;
+  width: 58px;
+  margin: -7px 0 0 auto;
+  color: #FFFFFF;
+  background: #D9822B;
+}
+
+.save-button:hover {
+  background: #A85F25;
+}
+
+/* Busca: padrão compartilhado baseado no cadastro. */
+.search-screen {
+  color: #6B4F3A;
+  background: #FAF7F2;
+}
+
+.search-page {
+  min-height: 270px;
+  background: #FFF4D6;
+  border-left: 6px solid #8A633F;
+}
+
+.search-page nav {
+  margin-bottom: 34px;
+}
+
+.search-page nav a {
+  color: #8A633F;
+}
+
+.search-page nav a:hover {
+  color: #A85F25;
+}
+
+.search-page h2 {
+  margin-bottom: 49px;
+}
+
+.search-form {
+  display: flex;
+  align-items: end;
+  gap: 20px;
+  max-width: 304px;
+  margin: 0 auto;
+}
+
+.search-form div {
+  flex: 1;
+}
+
+.search-form input {
+  margin-bottom: 0;
+  background: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+.search-form button {
+  width: 59px;
+  color: #FFFFFF;
+  background: #D9822B;
+}
+
+.search-form button:hover {
+  background: #A85F25;
+}
+
+/* Variações de fonte para comparação. */
+h1 {
+  font-family: Georgia, serif;
+}
+
+h2 {
+  font-family: "Palatino Linotype", "Book Antiqua", serif;
+}
+
+label {
+  font-family: Verdana, sans-serif;
+}
+
+label[for="responsavel"] {
+  font-family: Arial, sans-serif;
+}
+
+label[for="cpf"] {
+  font-family: Georgia, serif;
+}
+
+label[for="senha"] {
+  font-family: Verdana, sans-serif;
+}
+
+label[for="endereco"] {
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+label[for="numero"] {
+  font-family: "Courier New", monospace;
+}
+
+label[for="dependentes"] {
+  font-family: "Palatino Linotype", "Book Antiqua", serif;
+}
+
+label[for="buscar-cpf"] {
+  font-family: "Segoe UI", sans-serif;
+}
+
+button {
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+nav a:nth-of-type(1) {
+  font-family: Arial, sans-serif;
+}
+
+nav a:nth-of-type(2) {
+  font-family: Georgia, serif;
+}
+
+nav a:nth-of-type(3) {
+  font-family: Verdana, sans-serif;
+}
+
+nav a:nth-of-type(4) {
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+nav a:nth-of-type(5) {
+  font-family: "Courier New", monospace;
+}
+
+.card:nth-child(1) p {
+  font-family: Arial, sans-serif;
+}
+
+.card:nth-child(2) p {
+  font-family: "Palatino Linotype", "Book Antiqua", serif;
+}
+
+/* Fonte escolhida a partir de “Cadastros”. */
+body,
+body * {
+  font-family: Georgia, serif;
+}
+
+body nav a:nth-of-type(n) {
+  font-family: Georgia, serif;
+}

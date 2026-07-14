@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar - Amigos do Bem</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="cadastro-screen">
+    <main class="page form-page">
+      <nav>
+        <a href="dashboard.html">Início</a> | <a href="cadastro.html">Cadastros</a> | <a href="buscar.html">Doações</a> | <a href="cadastro.html">Cadastrar</a> | <a href="index.html">Sair</a>
+      </nav>
+
+      <h2>Novo Cadastro</h2>
+
+      <form>
+        <label for="responsavel">RESPONSÁVEL</label>
+        <input id="responsavel" type="text">
+
+        <label for="cpf">CPF</label>
+        <input id="cpf" class="field-cpf" type="text">
+
+        <div class="row">
+          <div class="field-address">
+            <label for="endereco">ENDEREÇO</label>
+            <input id="endereco" type="text">
+          </div>
+          <div class="field-number">
+            <label for="numero">NÚMERO</label>
+            <input id="numero" type="text">
+          </div>
+        </div>
+
+        <div class="field-dependents">
+          <label for="dependentes">DEPENDENTES</label>
+          <input id="dependentes" type="text">
+        </div>
+
+        <button class="save-button" type="button">SALVAR</button>
+      </form>
+    </main>
+  </body>
+</html>
