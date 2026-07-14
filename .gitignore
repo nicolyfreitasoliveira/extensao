@@ -1,0 +1,7 @@
+# Configuração local do Supabase: contém a URL e a chave pública do projeto.
+js/supabaseConfig.js
+
+# Evita o envio acidental de variáveis de ambiente e chaves privadas.
+.env
+.env.*
+!.env.example

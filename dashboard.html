@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Amigos do Bem</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script defer src="js/supabaseConfig.js"></script>
+    <script defer src="js/supabaseClient.js"></script>
+    <script defer src="js/auth.js"></script>
+  </head>
+  <body class="dashboard-screen">
+    <main class="page dashboard-page">
+      <nav>
+        <a href="dashboard.html">Início</a> | <a href="cadastro.html">Cadastros</a> | <a href="buscar.html">Doações</a> | <a href="cadastro.html">Cadastrar</a> | <a href="index.html" data-logout>Sair</a>
+      </nav>
+
+      <section class="cards">
+        <article class="card">
+          <p>Famílias Cadastradas: 1.250</p>
+          <div class="card-box"></div>
+        </article>
+        <article class="card">
+          <p>Cestas Entregues (Mês): 840</p>
+          <div class="card-box"></div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

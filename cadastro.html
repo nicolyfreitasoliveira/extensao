@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar - Amigos do Bem</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script defer src="js/supabaseConfig.js"></script>
+    <script defer src="js/supabaseClient.js"></script>
+    <script defer src="js/auth.js"></script>
+    <script defer src="js/cadastro.js"></script>
+  </head>
+  <body class="cadastro-screen">
+    <main class="page form-page">
+      <nav>
+        <a href="dashboard.html">Início</a> | <a href="cadastro.html">Cadastros</a> | <a href="buscar.html">Doações</a> | <a href="cadastro.html">Cadastrar</a> | <a href="index.html" data-logout>Sair</a>
+      </nav>
+
+      <h2>Novo Cadastro</h2>
+      <p id="cadastro-message" role="status" aria-live="polite" hidden></p>
+
+      <form id="cadastro-familia-form">
+        <label for="responsavel">RESPONSÁVEL</label>
+        <input id="responsavel" name="responsavel" type="text" required>
+
+        <label for="cpf">CPF</label>
+        <input id="cpf" name="cpf" class="field-cpf" type="text" inputmode="numeric" required>
+
+        <div class="row">
+          <div class="field-address">
+            <label for="endereco">ENDEREÇO</label>
+            <input id="endereco" name="endereco" type="text" required>
+          </div>
+          <div class="field-number">
+            <label for="numero">NÚMERO</label>
+            <input id="numero" name="numero" type="text" required>
+          </div>
+        </div>
+
+        <div class="field-dependents">
+          <label for="dependentes">DEPENDENTES</label>
+          <input id="dependentes" name="dependentes" type="text" inputmode="numeric">
+        </div>
+
+        <button class="save-button" type="submit">SALVAR</button>
+      </form>
+    </main>
+  </body>
+</html>
